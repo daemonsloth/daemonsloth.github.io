@@ -23,7 +23,7 @@ const PROFILE = {
       'Lead software engineer and computer science researcher focused on seamless mobile experiences, blockchain protocols, distributed systems and digital identity.',
     profile:
       'I work at the intersection of people-facing products and hard systems problems: mobile communications, verifiable credentials, content authenticity, and decentralized compute. My work turns ambitious protocols into experiences people can actually use.',
-    resumeUrl: 'https://daemonsloth.github.io/files/resume.pdf?v=2.2',
+    resumeUrl: 'https://daemonsloth.github.io/files/resume.pdf?v=2.3',
     linkedinUrl: 'https://linkedin.com/in/sidmaurya',
     githubUrl: 'https://github.com/daemonsloth',
     photo: {
